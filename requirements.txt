@@ -1,0 +1,5 @@
+ase==3.30.0
+chgnet==0.4.2
+mace-torch==0.3.17
+e3nn==0.4.4
+torch<2.10

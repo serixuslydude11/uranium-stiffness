@@ -1,0 +1,20 @@
+compound,C11,C12,C44,C22,C33,C13,C23,C55,C66,status,source
+UC,271,132,16,,,,,,,successful,Materials Project mp-aaaaadrt
+UN,385,117,47,,,,,,,successful,Materials Project mp-aaaaactt
+UO2,380,119,73,,,,,,,successful,Materials Project mp-aaaaacjl
+ZrC,450,103,150,,,,,,,successful,Materials Project mp-aaaaaedn
+ZrN,528,107,116,,,,,,,successful,Materials Project mp-aaaaacaa
+ThO2,354,106,74,,,,,,,successful,Materials Project mp-aaaaaayt
+MgO,274,90,141,,,,,,,successful,Materials Project mp-aaaaabwr
+TiC,504,125,162,,,,,,,successful,Materials Project mp-aaaaaayh
+TiN,607,114,162,,,,,,,successful,Materials Project mp-aaaaaasy
+HfC,500,108,166,,,,,,,successful,Materials Project mp-aaaabfep
+HfN,582,115,129,,,,,,,successful,Materials Project mp-aaaaaeeu
+NbN,679,118,84,,,,,,,successful,Materials Project mp-aaaaaciu
+US,50,165,-41,,,,,,,failed,Materials Project mp-aaaaadpf
+USe,-59,179,-71,,,,,,,failed,Materials Project mp-aaaaadel
+UTe,-56,116,-91,,,,,,,failed,Materials Project mp-aaaaadjh
+USb,-33,159,-75,,,,,,,failed,Materials Project mp-aaaaaatz
+UP,282,9,18,,,,,,,successful,Materials Project mp-aaaaaczj
+U,311,58,149,223,355,28,145,130,103,successful,Materials Project mp-aaaaaabs
+UTe2,96,28,28,136,90,46,26,57,31,successful,https://arxiv.org/abs/2303.03473

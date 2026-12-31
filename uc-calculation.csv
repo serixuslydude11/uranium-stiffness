@@ -1,0 +1,9 @@
+method,kind,a_angstrom,B,C11,C12,C44,total_miss,change_vs_plain_percent,dE_meV_T-3_T-1.5_0_T+1.5_T+3_S2_S4_S6
+Plain PBE,planned,4.9394,196.0,303.5,142.3,22.9,119.9,0.0,93.191 21.642 0.0 19.242 70.498 0.685 3.101 7.944
+PBE + spin-orbit,planned,4.9186,185.7,269.7,143.7,13.1,164.9,37.5,72.038 16.641 0.0 15.258 54.397 0.415 1.715 4.491
+PBE + U 2 eV,planned (repeated 25 December after the fault in Elk was found),4.9523,197.8,312.1,140.6,45.4,87.1,-27.4,106.283 24.187 0.0 20.081 69.479 1.59 6.652 15.616
+PBE + U 1.25 eV,extra check (repeated 25 December after the fault in Elk was found),4.9475,197.1,309.7,140.8,41.4,93.7,-21.8,102.264 23.356 0.0 19.78 70.084 1.422 6.012 14.214
+"PBE + U 2 eV, grid 12",extra check (missing energy added to the old runs),4.9528,206.2,321.8,148.4,53.7,86.5,-27.9,108.219 25.64 0.0 22.42 71.476 1.981 8.06 18.422
+"PBE + spin-orbit, 12 empty bands per atom, grid 12",extra check,4.9102,188.3,294.5,135.2,10.6,134.1,11.8,83.095 19.811 0.0 19.319 75.492 0.752 1.108 3.697
+"PBE + spin-orbit, 12 empty bands per atom",extra check,4.9116,186.7,291.0,134.5,2.8,144.7,20.7,80.73 17.93 0.0 18.025 73.927 -0.819 -0.499 1.433
+PBE + U 2 eV + spin-orbit (main test),planned,,,,,,,no valid stiffness: cubic nonmagnetic state unstable,

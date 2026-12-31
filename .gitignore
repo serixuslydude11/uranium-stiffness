@@ -1,0 +1,7 @@
+# Trained models: about 700 MB, too big for git. Remake them with finetune.py (see README.md).
+*.pt
+
+.venv/
+.tools/
+__pycache__/
+.DS_Store

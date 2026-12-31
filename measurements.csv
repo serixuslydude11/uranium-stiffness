@@ -1,0 +1,77 @@
+compound,quantity,low,high,unit,quoted_in,original_paper_checked
+UC,a,4.956,4.956,angstrom,https://arxiv.org/abs/2507.17576,no
+UC,C11,314,320,GPa,https://arxiv.org/abs/2507.17576 and https://www.osti.gov/servlets/purl/1811419,no
+UC,C12,77,79,GPa,https://arxiv.org/abs/2507.17576 and https://www.osti.gov/servlets/purl/1811419,no
+UC,C44,64,66,GPa,https://arxiv.org/abs/2507.17576 and https://www.osti.gov/servlets/purl/1811419,no
+UN,a,4.88,4.88,angstrom,https://arxiv.org/abs/2507.18786,no
+UN,C11,423.9,423.9,GPa,https://arxiv.org/abs/2507.18786 and https://www.osti.gov/servlets/purl/1845260,no
+UN,C12,98.1,98.1,GPa,https://arxiv.org/abs/2507.18786 and https://www.osti.gov/servlets/purl/1845260,no
+UN,C44,75.7,75.7,GPa,https://arxiv.org/abs/2507.18786 and https://www.osti.gov/servlets/purl/1845260,no
+UO2,a,5.47,5.47,angstrom,https://arxiv.org/abs/2606.21796,no
+UO2,C11,389.3,395,GPa,https://arxiv.org/abs/2606.21796 and https://www.sciencedirect.com/science/article/abs/pii/0022311565900899,abstract (high value only)
+UO2,C12,118.7,121,GPa,https://arxiv.org/abs/2606.21796 and https://www.sciencedirect.com/science/article/abs/pii/0022311565900899,abstract (high value only)
+UO2,C44,59.7,64.1,GPa,https://arxiv.org/abs/2606.21796 and https://www.sciencedirect.com/science/article/abs/pii/0022311565900899,abstract (high value only)
+ZrC,a,4.693,4.693,angstrom,https://arxiv.org/abs/2002.07903,no
+ZrC,C11,472,480,GPa,https://arxiv.org/abs/1301.6083 and https://arxiv.org/abs/2002.07903 and https://pubs.aip.org/aip/jap/article-abstract/37/10/3778/508946/Low-Temperature-Elastic-Properties-of-ZrC-and-TiC,abstract
+ZrC,C12,98.4,98.7,GPa,https://arxiv.org/abs/1301.6083 and https://arxiv.org/abs/2002.07903 and https://pubs.aip.org/aip/jap/article-abstract/37/10/3778/508946/Low-Temperature-Elastic-Properties-of-ZrC-and-TiC,abstract
+ZrC,C44,159.3,161.1,GPa,https://arxiv.org/abs/1301.6083 and https://arxiv.org/abs/2002.07903 and https://pubs.aip.org/aip/jap/article-abstract/37/10/3778/508946/Low-Temperature-Elastic-Properties-of-ZrC-and-TiC,abstract
+ZrN,a,4.578,4.578,angstrom,https://arxiv.org/abs/1111.2737,no
+ZrN,C11,471,471,GPa,https://pmc.ncbi.nlm.nih.gov/articles/PMC552926/,yes
+ZrN,C12,88,88,GPa,https://pmc.ncbi.nlm.nih.gov/articles/PMC552926/,yes
+ZrN,C44,138,138,GPa,https://pmc.ncbi.nlm.nih.gov/articles/PMC552926/,yes
+ThO2,a,5.60,5.60,angstrom,https://arxiv.org/abs/1204.2925,no
+ThO2,C11,367,367,GPa,https://arxiv.org/abs/1204.2925,no
+ThO2,C12,106,106,GPa,https://arxiv.org/abs/1204.2925,no
+ThO2,C44,79,79,GPa,https://arxiv.org/abs/1204.2925,no
+MgO,a,4.2163,4.2163,angstrom,https://www.jsg.utexas.edu/lin/files/FanPericlaseHighPTElasticityAM2019.pdf,yes
+MgO,C11,297.9,297.9,GPa,https://www.jsg.utexas.edu/lin/files/FanPericlaseHighPTElasticityAM2019.pdf,yes
+MgO,C12,95.1,95.1,GPa,https://www.jsg.utexas.edu/lin/files/FanPericlaseHighPTElasticityAM2019.pdf,yes
+MgO,C44,152.8,152.8,GPa,https://www.jsg.utexas.edu/lin/files/FanPericlaseHighPTElasticityAM2019.pdf,yes
+TiC,a,4.327,4.327,angstrom,https://arxiv.org/abs/1306.3139,no
+TiC,C11,514.5,514.5,GPa,https://pubs.aip.org/aip/jap/article-abstract/37/10/3778/508946/Low-Temperature-Elastic-Properties-of-ZrC-and-TiC,abstract
+TiC,C12,106,106,GPa,https://pubs.aip.org/aip/jap/article-abstract/37/10/3778/508946/Low-Temperature-Elastic-Properties-of-ZrC-and-TiC,abstract
+TiC,C44,178.8,178.8,GPa,https://pubs.aip.org/aip/jap/article-abstract/37/10/3778/508946/Low-Temperature-Elastic-Properties-of-ZrC-and-TiC,abstract
+TiN,a,4.235,4.235,angstrom,https://arxiv.org/abs/1306.3139,no
+TiN,C11,625,625,GPa,https://arxiv.org/abs/1306.3139,no
+TiN,C12,165,165,GPa,https://arxiv.org/abs/1306.3139,no
+TiN,C44,163,163,GPa,https://arxiv.org/abs/1306.3139,no
+HfC,a,4.64,4.64,angstrom,https://arxiv.org/abs/1306.3139,no
+HfC,C11,500,500,GPa,https://arxiv.org/abs/1306.3139,no
+HfC,C12,105,105,GPa,https://arxiv.org/abs/1306.3139,no
+HfC,C44,180,180,GPa,https://arxiv.org/abs/1306.3139,no
+HfN,a,4.52,4.52,angstrom,https://arxiv.org/abs/1306.3139,no
+HfN,C11,679,679,GPa,https://pmc.ncbi.nlm.nih.gov/articles/PMC552926/,yes
+HfN,C12,119,119,GPa,https://pmc.ncbi.nlm.nih.gov/articles/PMC552926/,yes
+HfN,C44,150,150,GPa,https://pmc.ncbi.nlm.nih.gov/articles/PMC552926/,yes
+NbN,a,4.389,4.389,angstrom,https://arxiv.org/abs/1111.2737,no
+NbN,C11,556,608,GPa,https://pmc.ncbi.nlm.nih.gov/articles/PMC552926/ and https://iopex6.iphy.ac.cn/PDFlist/2017/2320170824.pdf,one of two
+NbN,C12,134,152,GPa,https://pmc.ncbi.nlm.nih.gov/articles/PMC552926/ and https://iopex6.iphy.ac.cn/PDFlist/2017/2320170824.pdf,one of two
+NbN,C44,117,125,GPa,https://pmc.ncbi.nlm.nih.gov/articles/PMC552926/ and https://iopex6.iphy.ac.cn/PDFlist/2017/2320170824.pdf,one of two
+UAs,C11,240,260,GPa,https://przyrbwn.icm.edu.pl/APP/PDF/115/a115z313.pdf,no
+UAs,C44,21,31,GPa,https://przyrbwn.icm.edu.pl/APP/PDF/115/a115z313.pdf,no
+USb,C11,150,170,GPa,https://przyrbwn.icm.edu.pl/APP/PDF/115/a115z313.pdf,no
+USb,C12,-8,22,GPa,https://przyrbwn.icm.edu.pl/APP/PDF/115/a115z313.pdf,no
+USb,C44,10,30,GPa,https://przyrbwn.icm.edu.pl/APP/PDF/115/a115z313.pdf,no
+UTe2,C11,84.7,84.7,GPa,https://arxiv.org/abs/2303.03473,yes
+UTe2,C22,139.5,139.5,GPa,https://arxiv.org/abs/2303.03473,yes
+UTe2,C33,91.1,91.1,GPa,https://arxiv.org/abs/2303.03473,yes
+UTe2,C12,26.8,26.8,GPa,https://arxiv.org/abs/2303.03473,yes
+UTe2,C13,38.1,38.1,GPa,https://arxiv.org/abs/2303.03473,yes
+UTe2,C23,31.6,31.6,GPa,https://arxiv.org/abs/2303.03473,yes
+UTe2,C44,26.9,26.9,GPa,https://arxiv.org/abs/2303.03473,yes
+UTe2,C55,52.4,52.4,GPa,https://arxiv.org/abs/2303.03473,yes
+UTe2,C66,29.7,29.7,GPa,https://arxiv.org/abs/2303.03473,yes
+UCoAl,C11,138,138,GPa,https://arxiv.org/abs/2307.00703,yes
+UCoAl,C33,175,175,GPa,https://arxiv.org/abs/2307.00703,yes
+UCoAl,C12,52.7,52.7,GPa,https://arxiv.org/abs/2307.00703,yes
+UCoAl,C44,63.5,63.5,GPa,https://arxiv.org/abs/2307.00703,yes
+UCoAl,C66,42.8,42.8,GPa,https://arxiv.org/abs/2307.00703,yes
+U,C11,215,215,GPa,https://arxiv.org/abs/2210.01378 and https://pubs.aip.org/aip/jap/article-abstract/29/10/1473/161937/Adiabatic-Elastic-Moduli-of-Single-Crystal-Alpha,abstract
+U,C22,199,199,GPa,https://arxiv.org/abs/2210.01378 and https://pubs.aip.org/aip/jap/article-abstract/29/10/1473/161937/Adiabatic-Elastic-Moduli-of-Single-Crystal-Alpha,abstract
+U,C33,267,267,GPa,https://arxiv.org/abs/2210.01378 and https://pubs.aip.org/aip/jap/article-abstract/29/10/1473/161937/Adiabatic-Elastic-Moduli-of-Single-Crystal-Alpha,abstract
+U,C12,46,46,GPa,https://arxiv.org/abs/2210.01378 and https://pubs.aip.org/aip/jap/article-abstract/29/10/1473/161937/Adiabatic-Elastic-Moduli-of-Single-Crystal-Alpha,abstract
+U,C13,22,22,GPa,https://arxiv.org/abs/2210.01378 and https://pubs.aip.org/aip/jap/article-abstract/29/10/1473/161937/Adiabatic-Elastic-Moduli-of-Single-Crystal-Alpha,abstract
+U,C23,108,108,GPa,https://arxiv.org/abs/2210.01378 and https://pubs.aip.org/aip/jap/article-abstract/29/10/1473/161937/Adiabatic-Elastic-Moduli-of-Single-Crystal-Alpha,abstract
+U,C44,124,124,GPa,https://arxiv.org/abs/2210.01378 and https://pubs.aip.org/aip/jap/article-abstract/29/10/1473/161937/Adiabatic-Elastic-Moduli-of-Single-Crystal-Alpha,abstract
+U,C55,73,73,GPa,https://arxiv.org/abs/2210.01378 and https://pubs.aip.org/aip/jap/article-abstract/29/10/1473/161937/Adiabatic-Elastic-Moduli-of-Single-Crystal-Alpha,abstract
+U,C66,74,74,GPa,https://arxiv.org/abs/2210.01378 and https://pubs.aip.org/aip/jap/article-abstract/29/10/1473/161937/Adiabatic-Elastic-Moduli-of-Single-Crystal-Alpha,abstract
